@@ -3,8 +3,8 @@ class AnimeDlpCli < Formula
 
   desc "CLI utility for downloading anime from Kodik"
   homepage "https://github.com/alttux/anime-dlp"
-  url "https://github.com/alttux/anime-dlp/archive/refs/tags/v1.0.32.tar.gz"
-  sha256 "c4e5758b24fa591ee775cffadfdc35b8394601efceaf08c7ced24f5434d4f2a6"
+  url "https://github.com/alttux/anime-dlp/archive/refs/tags/v1.0.34.tar.gz"
+  sha256 "4889994f701af885bf2822bca2e97748e3e898a09bdd0a90a36f26131968fbfa"
   license "MIT"
 
   depends_on "ffmpeg"

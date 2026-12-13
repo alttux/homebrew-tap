@@ -1,6 +1,6 @@
 cask "anime-dlp" do
-  version "1.0.32"
-  sha256 "132b2865ebb6c0e1f7b52abbf9a77544cb71aa8943cd01d0a2eea1e1a3e8b5ac"
+  version "1.0.34"
+  sha256 "5a6a7d4259f8163fbd7c6a0bbbe18ecc4499add1ea5c7ee4ba15b097a5ab39ba"
 
   url "https://github.com/alttux/anime-dlp/releases/download/v#{version}/AnimeDlp-macOS-#{version}-arm64.dmg"
   name "AnimeDlp"
