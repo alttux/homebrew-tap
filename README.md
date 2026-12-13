@@ -6,6 +6,7 @@ Official Homebrew tap for [alttux](https://github.com/alttux) projects.
 
 ```bash
 brew tap alttux/tap
+brew trust alttux/tap   # required in Homebrew 7+ for Casks
 ```
 
 ### AnimeDlp (macOS GUI, Apple Silicon)
